@@ -28,6 +28,28 @@ These mention Smartlead/Clay as the next step; that step is optional. The rest o
 repo was skipped because it needs paid API keys (Smartlead, Prospeo, Zapmail, Clay,
 MillionVerifier), runs TypeScript scripts, or is built for high-volume sending.
 
+## Business building, sales and AI agents (top 10)
+
+| Skill | What it's for | Source |
+|---|---|---|
+| `founder-board` | Stress-tests a business idea or model with a three-member board | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) @ `fd9385b` |
+| `founder-cfo` | Unit economics before spending (has a local Python calculator) | same |
+| `founder-plan` | Compiles the founder skills' output into a business plan (has a local Python compiler) | same |
+| `proposal-generation` | Proposals, SOWs, NDAs, MSAs for closing deals | [shawnpang/startup-founder-skills](https://github.com/shawnpang/startup-founder-skills) @ `4ad31b4` |
+| `lead-scoring` | ICP definition, lead qualification, pipeline stages | same |
+| `partnership-outreach` | BD and partnership pitches (referral partners, integrators) | same |
+| `startup-context` | Shared startup context file the shawnpang skills read | same |
+| `founder-led-sales` | Coaching for first sales calls, champions, closing first clients | [AIDevGTM/gtm-cofounder](https://github.com/AIDevGTM/gtm-cofounder) @ `0e020ec` |
+| `skill-creator` | Build, test and improve your own agent skills (Anthropic official) | [anthropics/skills](https://github.com/anthropics/skills) @ `e4bb5d9` |
+| `mcp-builder` | Build MCP servers that connect agents to outside services (Anthropic official) | same |
+
+The two founder-skill Python helpers only read and write local JSON/Markdown files; no
+network calls. `skill-creator`'s eval scripts run `claude -p` to test skills.
+Not installed from founder-skill: `founder-offer`, `founder-pricing`, `founder-competitors`,
+`founder-marketing`, `founder-launch`, `founder-brand`, `founder-ops`, `founder-consumer`
+(overlap with marketingskills above). `founder-plan` works without them but will note
+their sections as missing.
+
 ## Other
 
 - `find-skills` — vercel-labs/skills
